@@ -1,0 +1,55 @@
+/* Phase 24.1 - responsive graph containment */
+.sda-charts {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-width: 0;
+}
+
+.sda-charts > .card {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.sda-line {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.sda-line svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.sda-line polyline {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sda-line > span { white-space: nowrap; }
+.sda-line > span:first-of-type { left: 0; }
+.sda-line > span:nth-of-type(2) {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.sda-line > span:last-child { right: 0; }
+.sda-donut { flex: 0 0 130px; }
+
+@media (max-width: 900px) {
+  .sda-charts { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .sda-line { height: 190px; }
+  .sda-line svg { height: 160px; }
+  .sda-charts > .card { padding: 14px; }
+}
+
+@media (max-width: 430px) {
+  .sda-line { height: 175px; }
+  .sda-line svg { height: 145px; }
+}

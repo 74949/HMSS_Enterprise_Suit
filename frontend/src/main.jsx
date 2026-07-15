@@ -1,0 +1,25 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App.jsx';
+import { GoogleOAuthProvider } from '@react-oauth/google';
+import './styles/global.css';
+import './styles/clinical.css';
+import './styles/phase4.css';
+import './styles/psg.css';
+import './styles/phase6.css';
+import './styles/admin.css';
+import './styles/inpatient.css';
+import './styles/edf-viewer.css';
+import './styles/phase17.css';
+import './styles/phase18.css';
+import './styles/phase18-update.css';
+import './styles/phase19.css';
+import './styles/phase20.css';
+import './styles/phase20-update.css';
+import './styles/phase22.css';
+import './styles/phase22-fix.css';
+import './styles/hft.css';
+import './styles/sleep-disorders.css';
+import './styles/sleep-disorders-fix.css';
+
+ReactDOM.createRoot(document.getElementById('root')).render(<React.StrictMode><GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID||'google-login-not-configured'}><App /></GoogleOAuthProvider></React.StrictMode>);
